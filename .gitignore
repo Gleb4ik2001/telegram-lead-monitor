@@ -1,0 +1,30 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+*auth*
+*token*
+*qr*.png
+*qr*.jpg
+
+# Runtime data, database, logs
+data/*.sqlite*
+data/*.db*
+data/state/
+logs/*.log
+logs/*.out
+logs/*.err
+
+# Python & tooling
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+venv/
+.venv/

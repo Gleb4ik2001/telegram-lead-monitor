@@ -1,0 +1,10 @@
+lead_criteria:
+  require_concrete_need: true
+  exclude_news: true
+  exclude_vacancies: true
+  exclude_general_chat: true
+  exclude_seller_offers_without_buyer_request: true
+  min_confidence: 0.7
+
+delivery:
+  dry_run_default: true

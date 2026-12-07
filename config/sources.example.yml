@@ -1,0 +1,10 @@
+capture:
+  include_dialogs: []
+  exclude_dialogs: []
+  include_private_dialogs: false
+  include_edits: true
+  include_replies: true
+
+limits:
+  backfill_per_dialog: 50
+  batch_size: 20
